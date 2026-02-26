@@ -408,3 +408,11 @@
   }
 })();
 </script>
+<script>
+setInterval(() => {
+  window.parent.postMessage({
+    type: 'resize',
+    height: document.getElementById('pvRoot').scrollHeight + 24
+  }, '*');
+}, 300);
+</script>
